@@ -2,10 +2,10 @@
   "petName": "Demo Dragon",
   "hp": 100,
   "maxHp": 100,
-  "xp": 16536,
+  "xp": 16611,
   "mood": "excited",
   "moodScore": 5,
   "level": 4,
-  "lastFed": "2026-12-27 05:14:29",
-  "streak": 365
+  "lastFed": "2026-12-28 05:45:08",
+  "streak": 366
 }
